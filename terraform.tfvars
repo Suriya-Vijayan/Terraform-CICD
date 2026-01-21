@@ -1,3 +1,3 @@
-ami_id        = "ami-0f5ee92e2d63afc18"
+ami_id        = "ami-019715e0d74f695be"
 instance_name = "Terraform-Jenkins-EC2"
 
